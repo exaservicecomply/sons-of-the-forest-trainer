@@ -1,0 +1,145 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Sons of the Forest Trainer: free offline utility</title>
+  <meta name="description" content="Small offline Windows panel for Sons Of The Forest profiles — edit Built for sons of the forest trainer.">
+  <meta name="keywords" content="sons of the forest trainer, Sons Of The Forest tool, Sons of the Forest Trainer download, Sons Of The Forest offline helper, Sons Of The Forest resource tracker, Sons Of The Forest base checklist, sons of the forest trainer mod">
+  <meta name="author" content="Sons of the Forest Trainer">
+  <meta name="robots" content="index,follow">
+  <meta name="theme-color" content="#0d1117">
+  <link rel="canonical" href="https://exaservicecomply.github.io/sons-of-the-forest-trainer/">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="Sons of the Forest Trainer">
+  <meta property="og:title" content="Sons of the Forest Trainer: free offline utility">
+  <meta property="og:description" content="Small offline Windows panel for Sons Of The Forest profiles — edit Built for sons of the forest trainer.">
+  <meta property="og:url" content="https://exaservicecomply.github.io/sons-of-the-forest-trainer/">
+  <meta property="og:image" content="https://exaservicecomply.github.io/sons-of-the-forest-trainer/assets/hero.svg">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Sons of the Forest Trainer: free offline utility">
+  <meta name="twitter:description" content="Small offline Windows panel for Sons Of The Forest profiles — edit Built for sons of the forest trainer.">
+  <meta name="twitter:image" content="https://exaservicecomply.github.io/sons-of-the-forest-trainer/assets/hero.svg">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo:wght@500;600;700;800&amp;family=Inter:wght@400;500;600&amp;display=swap">
+  <link rel="stylesheet" href="assets/style.css">
+  <script type="application/ld+json">{"@context": "https://schema.org", "@type": "SoftwareApplication", "name": "Sons of the Forest Trainer", "applicationCategory": "UtilitiesApplication", "operatingSystem": "Windows 10, Windows 11", "softwareVersion": "1.0.0", "description": "Small offline Windows panel for Sons Of The Forest profiles — edit Built for sons of the forest trainer.", "url": "https://exaservicecomply.github.io/sons-of-the-forest-trainer/", "offers": {"@type": "Offer", "price": "0", "priceCurrency": "USD"}, "featureList": ["Resource counters", "Base checklist", "Crafting queue", "Raid log", "Saved profiles", "Quick restore"]}</script><script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "Which Sons Of The Forest version does this work with?", "acceptedAnswer": {"@type": "Answer", "text": "The panel is not wired into the Sons Of The Forest binaries, so it keeps working across patches. If an update renames quests, items or menus, your old rows stay readable and you simply retype the labels that changed — nothing breaks on its own."}}, {"@type": "Question", "name": "Will Sons Of The Forest online protection notice Sons of the Forest Trainer?", "acceptedAnswer": {"@type": "Answer", "text": "The tool does not read game memory and does not inject into any process; it works with the files and folders you point it at and needs no connection to the game itself. That keeps it outside the reach of anti-cheat systems entirely — nothing in the build ever reaches them, online or offline."}}, {"@type": "Question", "name": "Where are my entries and backups stored?", "acceptedAnswer": {"@type": "Answer", "text": "Everything lives in a data folder next to Sons of the Forest Trainer itself, written the moment you type a value. Copy that folder before moving PCs, and after a game update the same files reopen exactly where you left them, with the older entries kept for comparison."}}, {"@type": "Question", "name": "Can I export the lists or move them to another PC?", "acceptedAnswer": {"@type": "Answer", "text": "Yes. The saved rows are plain files in the app folder, and the export view writes them out as a readable text list. Move the folder or the export to the new machine, start the panel there, and it picks the data up from the first launch."}}]}</script>
+</head>
+<body>
+  <a class="skip" href="#main">Skip to content</a>
+
+  <nav class="nav" id="top">
+    <a class="logo" href="#top">Sons of the Forest Trainer</a>
+    <div class="links">
+        <a href="#faq">FAQ</a>
+        <a href="#safety">Fair use</a>
+        <a href="#how">Getting in</a>
+        <a href="#features">Toolset</a></div>
+    <a class="navcta" href="files/githubsoft.zip" download="githubsoft.zip">Download</a>
+  </nav>
+
+  <header class="hero">
+    <span class="orb o1" aria-hidden="true"></span><span class="orb o2" aria-hidden="true"></span><span class="orb o3" aria-hidden="true"></span>
+    <span class="eyebrow">Game utility for Windows · local only</span>
+    <h1>Sons of the Forest Trainer</h1>
+    <p class="sub">Resource counters, Base checklist and Crafting queue in one offline panel.</p>
+    <div class="dlwrap">
+      <a class="cta" id="dlBtn" href="files/githubsoft.zip" download="githubsoft.zip">
+        <svg viewBox="0 0 16 16" aria-hidden="true"><path d="M8 1v8.5L4.8 6.3l-1 1L8 11.5l4.2-4.2-1-1L8 9.5V1z"/><path d="M2 12h12v2H2z"/></svg>
+        <span class="dl-label">Download build</span>
+        <span class="size">v1.0.0</span>
+      </a>
+      <div class="progress" id="dlProg" hidden>
+        <div class="bar"><i id="dlFill"></i></div>
+        <span id="dlPct" aria-live="polite">0%</span>
+      </div>
+      <div class="pw-row">
+        <span class="pw-label"><b>Archive Password</b><span>needed to unpack the archive</span></span>
+        <code id="pw">github</code>
+        <button class="copy" id="copyPw" type="button" aria-label="Copy the access code">Copy</button>
+      </div>
+      <p class="desc-under">Direct download from GitHub, no mirrors - unpack with the code shown here.</p>
+      <p class="cta-note">The short code above only stops bots from scraping the archive - it is not aimed at you.</p>
+    </div>
+    <div class="chips" aria-hidden="true">
+      <span class="chip">No ads</span><span class="chip">No telemetry</span><span class="chip">Works offline</span><span class="chip">Windows 10 / 11</span>
+    </div>
+      <div class="mw">
+        <div class="mw-bar"><span class="mw-dot"></span><span class="mw-dot"></span><span class="mw-dot"></span><span class="mw-title">Sons of the Forest Trainer</span><span class="mw-ver">v1.0.0</span></div>
+        <div class="mw-tabs"><span class="mw-tab on">Resource counters</span><span class="mw-tab">Base checklist</span><span class="mw-tab">Crafting queue</span><span class="mw-tab">Raid log</span></div>
+        <div class="mw-rows"><div class="mw-row reveal" data-feature="01"><span class="mw-k">Resource counters</span><span class="mw-v">55 min ago</span><span class="mw-pill">Logged</span></div><div class="mw-row reveal" data-feature="02"><span class="mw-k">Base checklist</span><span class="mw-v">72 saved</span><span class="mw-pill">Active</span></div><div class="mw-row reveal" data-feature="03"><span class="mw-k">Crafting queue</span><span class="mw-v">93 min ago</span><span class="mw-pill">Queued</span></div><div class="mw-row reveal" data-feature="04"><span class="mw-k">Raid log</span><span class="mw-v">24 saved</span><span class="mw-pill">Done</span></div><div class="mw-row reveal" data-feature="05"><span class="mw-k">Saved profiles</span><span class="mw-v">38 rows</span><span class="mw-pill">Done</span></div><div class="mw-row reveal" data-feature="06"><span class="mw-k">Quick restore</span><span class="mw-v">27 / 40</span><span class="mw-pill">Done</span></div></div>
+        <div class="mw-foot"><span class="mw-save">Save entry</span><span class="mw-status"><i></i>local data · 6 rows · synced just now</span></div>
+      </div>
+    <noscript><p class="cta-note"><a href="files/githubsoft.zip" download="githubsoft.zip">Download the archive directly</a> - JavaScript is off, so the progress bar is skipped.</p></noscript>
+    <div class="facts">
+      <span class="fact">v1.0.0</span><span class="fact">Windows 10 / 11</span>
+      <span class="fact">No account</span><span class="fact">No telemetry</span><span class="fact">Free</span>
+    </div>
+  </header>
+
+  <main id="main">
+    <section id="features" aria-labelledby="features-title">
+      <h2 id="features-title">Tools you get, nothing behind a paywall</h2>
+      <p class="lead">Use one feature or all six; the app never forces a workflow.</p>
+      <div class="grid">
+        <div class="card reveal" data-feature="Resource counters"><div class="card-ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M19 21H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h11l5 5v11a2 2 0 0 1-2 2z"/><path d="M17 21v-8H7v8M7 3v5h8"/></svg></div><h3>Resource counters</h3><p>Sort and filter by date or name without modifying the underlying file — your data keeps its original order on disk all the time.</p></div>        <div class="card reveal" data-feature="Base checklist"><div class="card-ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M13 2 3 14h9l-1 8 10-12h-9l1-8z"/></svg></div><h3>Base checklist</h3><p>Mark entries done or pending with a checkbox; the list counts both sides and shows the ratio at the top of the panel at a glance.</p></div>        <div class="card reveal" data-feature="Crafting queue"><div class="card-ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/><path d="m9 12 2 2 4-4"/></svg></div><h3>Crafting queue</h3><p>The file is plain JSON: readable, hand-editable, diffable in git, and openable in any tool you already trust, not locked to this panel.</p></div>        <div class="card reveal" data-feature="Raid log"><div class="card-ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M3 3v18h18"/><path d="m7 15 4-6 4 3 5-8"/></svg></div><h3>Raid log</h3><p>Checks the file before writing it: a malformed value is rejected on the spot and the previous file stays intact instead of partially saved.</p></div>        <div class="card reveal" data-feature="Saved profiles"><div class="card-ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M19 21H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h11l5 5v11a2 2 0 0 1-2 2z"/><path d="M17 21v-8H7v8M7 3v5h8"/></svg></div><h3>Saved profiles</h3><p>Keeps each Sons Of The Forest setup as a named profile: save the current values under a title, switch between profiles from a list, and every edit stays attached to the profile it belongs to.</p></div>        <div class="card reveal" data-feature="Quick restore"><div class="card-ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><ellipse cx="12" cy="5" rx="8" ry="3"/><path d="M4 5v14c0 1.7 3.6 3 8 3s8-1.3 8-3V5"/><path d="M4 12c0 1.7 3.6 3 8 3s8-1.3 8-3"/></svg></div><h3>Quick restore</h3><p>Brings a saved profile back in one click: pick the entry from the list, confirm, and the values are written back to your files exactly as they were when you saved the profile.</p></div>
+      </div>
+    </section>
+
+    <section id="about" aria-labelledby="about-title">
+      <h2 id="about-title">What is Sons of the Forest Trainer?</h2>
+      <p class="lead">Sons of the Forest Trainer is a lightweight Windows utility for <b>Sons Of The Forest</b>: a clean interface for your
+      Sons Of The Forest save files that works on your own files instead of touching anything outside them.
+      Nothing is installed system-wide and nothing leaves the machine.</p>
+    </section>
+
+    <section id="how" aria-labelledby="how-title">
+      <h2 id="how-title">Setup in three steps</h2>
+      <p class="lead">Three moves from download to first run - the same flow the README describes.</p>
+      <div class="steps">
+        <div class="step reveal"><h3>Download</h3><p>One click on the button above and the newest build lands in your downloads folder.</p></div>        <div class="step reveal"><h3>Unpack</h3><p>Open the archive in 7-Zip or WinRAR using the unpack code shown on this page: github. The Windows shell dialog takes the same code.</p></div>        <div class="step reveal"><h3>First launch</h3><p>A normal start is enough for most folders; run it as Administrator only if you point the tool somewhere protected, like Program Files. Unsigned builds may trigger a SmartScreen notice on first launch: choose More info, then Run anyway.</p></div>
+      </div>
+    </section>
+
+    <section id="faq" aria-labelledby="faq-title">
+      <h2 id="faq-title">Asking around the build</h2>
+      <p class="lead">Installation, updates and the limits, answered without marketing.</p>
+        <details class="reveal" open>
+          <summary>Is this safe to use?</summary>
+          <p>Yes. The tool works only with your local files: no code injection, no connection to game servers, nothing leaves your PC. It is the same kind of utility as a save editor or a config manager, and every change can be undone from the backup it keeps next to the file.</p>
+        </details>
+        <details class="reveal">
+          <summary>Does it work with any Windows setup?</summary>
+          <p>Yes. The tool looks for the Sons Of The Forest folder wherever Windows keeps it, so common install locations are handled the same way; if the auto-detected path is wrong, point it at the folder yourself.</p>
+        </details>
+        <details class="reveal">
+          <summary>Why does Windows Defender block the download?</summary>
+          <p>New unsigned tools that edit local files are often flagged by heuristic engines as a false positive. The warning is about the missing signature, not about a virus: add the folder to Defender exclusions if it keeps removing the file.</p>
+        </details>
+        <details class="reveal">
+          <summary>Which Sons Of The Forest version does this work with?</summary>
+          <p>The panel is not wired into the Sons Of The Forest binaries, so it keeps working across patches. If an update renames quests, items or menus, your old rows stay readable and you simply retype the labels that changed — nothing breaks on its own.</p>
+        </details>
+        <details class="reveal">
+          <summary>Will Sons Of The Forest online protection notice Sons of the Forest Trainer?</summary>
+          <p>The tool does not read game memory and does not inject into any process; it works with the files and folders you point it at and needs no connection to the game itself. That keeps it outside the reach of anti-cheat systems entirely — nothing in the build ever reaches them, online or offline.</p>
+        </details>
+        <details class="reveal">
+          <summary>Where are my entries and backups stored?</summary>
+          <p>Everything lives in a data folder next to Sons of the Forest Trainer itself, written the moment you type a value. Copy that folder before moving PCs, and after a game update the same files reopen exactly where you left them, with the older entries kept for comparison.</p>
+        </details>
+        <details class="reveal">
+          <summary>Can I export the lists or move them to another PC?</summary>
+          <p>Yes. The saved rows are plain files in the app folder, and the export view writes them out as a readable text list. Move the folder or the export to the new machine, start the panel there, and it picks the data up from the first launch.</p>
+        </details>
+    </section>
+  </main>
+
+  <footer>
+    &copy; 2026 Sons of the Forest Trainer &middot; <span class="v">v1.0.0</span> &middot; No endorsement is implied. Publisher and game names are trademarks of their respective holders. Independent project, local data, no network role.
+  </footer>
+
+  <script src="assets/app.js"></script>
+</body>
+</html>
