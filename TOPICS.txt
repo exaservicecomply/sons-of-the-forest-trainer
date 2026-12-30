@@ -1,0 +1,16 @@
+sons-of-the-forest-trainer
+forest-trainer
+resource-counters
+base-checklist
+crafting-queue
+raid-log
+saved-profiles
+quick-restore
+sons-of-the-forest
+sons-of-the-forest-windows
+sons-of-the-forest-tool
+sons-of-the-forest-save-editor
+sons-of-the-forest-config-editor
+sons
+forest
+trainer

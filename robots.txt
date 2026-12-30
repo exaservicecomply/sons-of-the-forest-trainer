@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://exaservicecomply.github.io/sons-of-the-forest-trainer/sitemap.xml
